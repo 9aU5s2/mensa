@@ -1,0 +1,15 @@
+{
+  "name": "Mensa Karten Tracker",
+  "short_name": "Mensa",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#7f7f7f",
+  "theme_color": "#4a4a4a",
+  "icons": [
+    {
+      "src": "card.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
